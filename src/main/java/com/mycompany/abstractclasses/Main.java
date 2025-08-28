@@ -11,18 +11,18 @@ public class Main {
     public static void main(String[] args) 
     {
         Scanner scan = new Scanner(System.in);
-        // Shape s = new Shape(); // Error → cannot instantiate abstract class
+         Shape s = new Shape(); // Error → cannot instantiate abstract class
 
-//        Shape c = new Circle(5, "Red");   // allowed via subclass
-//        Shape r = new Rectangle(4, 6, "Pink");
-//
-//        c.displayShapeDetails();// inherited non abstract method
-//        
-//        //Printing out the area of circle calculated by the abstract method 
-//        System.out.println("Circle area: " + c.area());
+        Shape c = new Circle(5, "Red");   // allowed via subclass
+        Shape r = new Rectangle(4, 6, "Pink");
 
-//        r.displayShapeDetails(); //inherited non abstract method
-//        System.out.println("Rectangle area: " + r.area());
+        c.displayShapeDetails();// inherited non abstract method
+        
+        //Printing out the area of circle calculated by the abstract method 
+        System.out.println("Circle area: " + c.area());
+
+        r.displayShapeDetails(); //inherited non abstract method
+        System.out.println("Rectangle area: " + r.area());
         
         System.out.print("Enter the Circle's radius: ");
         double radius = scan.nextDouble();
